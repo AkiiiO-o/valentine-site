@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine 💘</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="heart-bg"></div>
+
+  <div class="main-layout">
+
+    <!-- MUSIC PLAYER -->
+    <div class="player-card">
+      <img src="images/album.jpg" class="album-cover">
+
+      <div class="song-info">
+        <h3>I Wanna Be Yours</h3>
+        <p>Arctic Monkeys</p>
+      </div>
+
+      <input type="range" id="progress" value="0">
+
+      <div class="controls">
+        <button onclick="restartSong()">⏮️</button>
+        <button onclick="playPause()" id="playBtn">▶️</button>
+        <button>⏭️</button>
+      </div>
+
+      <audio id="song" src="music/Arctic-Monkeys-I-Wanna-Be-Yours-(RawPraise.ng).mp3"></audio>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+      <img src="images/main.jpg" class="main-img">
+      <h1>Will you be my Valentine? 💖</h1>
+
+      <div class="buttons">
+        <button class="yes" onclick="goYes()">Yes</button>
+        <button class="no" id="noBtn">No</button>
+      </div>
+    </div>
+
+    <!-- PHOTO FRAME -->
+    <div class="photo-card" onclick="nextImage()">
+      <img id="frameImg" src="images/pic1.png">
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
